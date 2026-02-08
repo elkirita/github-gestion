@@ -6,6 +6,7 @@ public class Veterinaria {
 
     public Veterinaria() {
         listaMascotas = new ArrayList<>();
+        //comentario
     }
 
     public void agregarMascota(Mascota mascota) {
